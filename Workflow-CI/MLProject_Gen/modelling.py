@@ -19,8 +19,9 @@ mlflow.set_experiment("Eksperimen Jantung - Random Forest Tuning")
 # --- 2. LOAD DATA ---
 # Pastikan path ini benar sesuai struktur folder Anda
 # Data diambil dari hasil preprocessing di folder sebelah
-TRAIN_PATH = "../preprocessing/heart_disease_clean/heart_train.csv"
-TEST_PATH = "../preprocessing/heart_disease_clean/heart_test.csv"
+# Perhatikan tanda ../.. (double)
+TRAIN_PATH = "../../preprocessing/heart_disease_clean/heart_train.csv"
+TEST_PATH = "../../preprocessing/heart_disease_clean/heart_test.csv"
 
 print("Sedang membaca data...")
 try:

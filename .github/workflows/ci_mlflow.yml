@@ -1,0 +1,33 @@
+name: CI Workflow - MLflow Project
+
+# Robot ini bekerja kalau ada perubahan di folder Workflow-CI
+on:
+  push:
+    paths:
+      - 'Workflow-CI/**'
+
+jobs:
+  run-mlflow-project:
+    runs-on: ubuntu-latest
+    
+    steps:
+    # 1. Ambil kode terbaru
+    - name: Checkout Code
+      uses: actions/checkout@v3
+
+    # 2. Siapkan Python
+    - name: Set up Python
+      uses: actions/setup-python@v4
+      with:
+        python-version: '3.9'
+
+    # 3. Install Library yang dibutuhkan
+    - name: Install Dependencies
+      run: |
+        pip install mlflow dagshub pandas scikit-learn matplotlib seaborn setuptools
+
+    # 4. Jalankan MLflow Project
+    # Kita pakai --env-manager=local agar menggunakan python yang sudah kita install di atas
+    - name: Run MLflow Project
+      run: |
+        mlflow run Workflow-CI/MLProject_Gen --env-manager=local
