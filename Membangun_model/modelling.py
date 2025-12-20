@@ -17,11 +17,8 @@ mlflow.set_tracking_uri(DAGSHUB_URI)
 mlflow.set_experiment("Eksperimen Jantung - Random Forest Tuning")
 
 # --- 2. LOAD DATA ---
-# Pastikan path ini benar sesuai struktur folder Anda
-# Data diambil dari hasil preprocessing di folder sebelah
-# Perhatikan tanda ../.. (double)
-TRAIN_PATH = "../../preprocessing/heart_disease_clean/heart_train.csv"
-TEST_PATH = "../../preprocessing/heart_disease_clean/heart_test.csv"
+TRAIN_PATH = "heart_disease_clean/heart_train.csv"
+TEST_PATH = "heart_disease_clean/heart_test.csv"
 
 print("Sedang membaca data...")
 try:
@@ -40,7 +37,6 @@ y_test = test_df['target']
 # --- 3. TRAINING & TUNING (Skilled/Advance) ---
 print("Mulai Training & Tuning dengan MLflow...")
 
-# Mulai MLflow Run
 with mlflow.start_run(run_name="RF_Hyperparameter_Tuning"):
     
     # A. Hyperparameter Tuning

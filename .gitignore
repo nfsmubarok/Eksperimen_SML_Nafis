@@ -1,0 +1,6 @@
+grafana_server/
+prometheus_server/
+*.exe
+*.zip
+*.dll
+__pycache__/

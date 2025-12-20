@@ -1,0 +1,9 @@
+Workflow CI - Muhammad Nafis Mubarok
+
+Berikut adalah tautan ke Repository GitHub yang berisi MLProject dan Workflow:
+
+Link Repository: [https://github.com/nfsmubarok/SMSML_MuhammadNafisMubarok/tree/main/Workflow-CI]
+
+
+Catatan:
+Sesuai instruksi reviewer, folder 'Workflow-CI' dan 'MLProject' tidak disertakan dalam ZIP ini, melainkan dapat diakses melalui tautan repository di atas.

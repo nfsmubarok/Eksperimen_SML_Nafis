@@ -30,4 +30,4 @@ jobs:
         MLFLOW_TRACKING_USERNAME: "nfsmubarok"
         MLFLOW_TRACKING_PASSWORD: "e0bb2bc4dfb1ca1dd701f97e95b0c2465175136c"
       run: |
-        mlflow run Workflow-CI/MLProject_Gen --env-manager=local
+        mlflow run Workflow-CI/MLProject --env-manager=local

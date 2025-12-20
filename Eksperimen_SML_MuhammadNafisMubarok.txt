@@ -1,0 +1,12 @@
+
+
+Eksperimen SML - Muhammad Nafis Mubarok
+
+Berikut adalah tautan ke Repository GitHub yang berisi Dataset Raw dan Proses Preprocessing (Eksperimen):
+
+Link Repository: [https://github.com/nfsmubarok/SMSML_MuhammadNafisMubarok]
+
+Link Preprocessing : [https://github.com/nfsmubarok/SMSML_MuhammadNafisMubarok/tree/main/preprocessing]
+
+Catatan:
+Sesuai instruksi reviewer, folder 'preprocessing' dan dataset raw tidak disertakan dalam ZIP ini, melainkan dapat diakses melalui tautan repository di atas.
